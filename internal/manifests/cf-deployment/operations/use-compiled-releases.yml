@@ -72,12 +72,12 @@
   path: /releases/name=cflinuxfs4
   value:
     name: cflinuxfs4
-    sha1: sha256:484acb131a0b0ab0a8efdb27fdc6e2b7da2e7ef3b2c163b1f57dacb5102b9589
+    sha1: sha256:9dc3b2d2368a7e04996621fcd818cbbe6ffcb2bb2401648a2608909389fc70f6
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/cflinuxfs4-1.336.0-ubuntu-noble-1.333-20261113-182901-685358449.tgz
-    version: 1.336.0
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/cflinuxfs4-1.337.0-ubuntu-noble-1.333-20261120-180657-947797858.tgz
+    version: 1.337.0
 - type: replace
   path: /releases/name=credhub
   value:
@@ -102,12 +102,12 @@
   path: /releases/name=dotnet-core-buildpack
   value:
     name: dotnet-core-buildpack
-    sha1: sha256:956c58b425c2cdbfb72021a0430b6579de27e7653d8be2e46108e0e7c36eb534
+    sha1: sha256:2b01b696b635eba7bfbfc46a54503c22f12e5962874cb36a91e9239ee3ae90c7
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/dotnet-core-buildpack-2.4.54-ubuntu-noble-1.333-20261102-095533-762521122.tgz
-    version: 2.4.54
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/dotnet-core-buildpack-2.4.55-ubuntu-noble-1.333-20261120-122050-320886694.tgz
+    version: 2.4.55
 - type: replace
   path: /releases/name=garden-runc
   value:
@@ -202,12 +202,12 @@
   path: /releases/name=php-buildpack
   value:
     name: php-buildpack
-    sha1: sha256:cd6ec88bc6b6450023991edd1010bf6294693bcc552ab8c83cd44fc5593fc97d
+    sha1: sha256:0671f8b29fe08d356c07dfc85bff57c6b5dd65dcaf998cd54925474d5f72fa91
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/php-buildpack-5.1.5-ubuntu-noble-1.333-20261022-221605-194624257.tgz
-    version: 5.1.5
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/php-buildpack-5.1.6-ubuntu-noble-1.333-20261120-121814-541633328.tgz
+    version: 5.1.6
 - type: replace
   path: /releases/name=pxc
   value:
