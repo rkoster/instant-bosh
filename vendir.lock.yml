@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bumping CPI bosh-aws-cpi to version 107.5.0
-      sha: 92972079c482ba7ed611a94cf3c53e6c973b8eff
+      commitTitle: Bumping bosh to version 283.1.23
+      sha: 9907976ad0b46f5221c5fb6318a33dc5f94881a8
       tags:
-      - last-xenial-5863-g92972079
+      - last-xenial-5866-g9907976a
     path: bosh-deployment
   - git:
       commitTitle: Use final release v1 from bosh.io
@@ -22,10 +22,10 @@ directories:
   path: internal/manifests/cf-deployment
 - contents:
   - git:
-      commitTitle: Bumping CPI bosh-aws-cpi to version 107.5.0
-      sha: 92972079c482ba7ed611a94cf3c53e6c973b8eff
+      commitTitle: Bumping bosh to version 283.1.23
+      sha: 9907976ad0b46f5221c5fb6318a33dc5f94881a8
       tags:
-      - last-xenial-5863-g92972079
+      - last-xenial-5866-g9907976a
     path: .
   path: internal/manifests/bosh-deployment
 - contents:
