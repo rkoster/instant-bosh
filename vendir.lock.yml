@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bumping bosh to version 283.1.23
-      sha: 9907976ad0b46f5221c5fb6318a33dc5f94881a8
+      commitTitle: Bumping bosh-warden-cpi to version 45.2.12
+      sha: 7bc808e761efe563c6dd1825f91aed1ee7adeeb3
       tags:
-      - last-xenial-5866-g9907976a
+      - last-xenial-5868-g7bc808e7
     path: bosh-deployment
   - git:
       commitTitle: Use final release v1 from bosh.io
@@ -14,18 +14,18 @@ directories:
   path: manifests
 - contents:
   - git:
-      commitTitle: Update cf-deployment manifest version to v62.3.0
-      sha: ee05c2518296f126619416beabd4623fbfff7793
+      commitTitle: Update cf-deployment manifest version to v62.4.0
+      sha: 8b46299911b276f67f87aa8104002f07277c03fe
       tags:
-      - v62.3.0
+      - v62.4.0
     path: .
   path: internal/manifests/cf-deployment
 - contents:
   - git:
-      commitTitle: Bumping bosh to version 283.1.23
-      sha: 9907976ad0b46f5221c5fb6318a33dc5f94881a8
+      commitTitle: Bumping bosh-warden-cpi to version 45.2.12
+      sha: 7bc808e761efe563c6dd1825f91aed1ee7adeeb3
       tags:
-      - last-xenial-5866-g9907976a
+      - last-xenial-5868-g7bc808e7
     path: .
   path: internal/manifests/bosh-deployment
 - contents:
