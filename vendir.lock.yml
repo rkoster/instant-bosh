@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bumping CPI bosh-google-cpi to version 50.1.13
-      sha: 0b1e7ecfab9641a7524e29724314d7e9814b452c
+      commitTitle: Bumping garden-runc to version 1.107.0
+      sha: 20c5ae5a91e87f4cb459e95bf6e22ad38cd2515d
       tags:
-      - last-xenial-5964-g0b1e7ecf
+      - last-xenial-5966-g20c5ae5a
     path: bosh-deployment
   - git:
       commitTitle: Use final release v1 from bosh.io
@@ -14,18 +14,18 @@ directories:
   path: manifests
 - contents:
   - git:
-      commitTitle: Update cf-deployment manifest version to v62.5.0
-      sha: b8c4ccf79772f4530daa773698cace1206dc927e
+      commitTitle: Update cf-deployment manifest version to v63.0.0
+      sha: 0351bb64086d681f2dbf5e8642d6576916b36883
       tags:
-      - v62.5.0
+      - v63.0.0
     path: .
   path: internal/manifests/cf-deployment
 - contents:
   - git:
-      commitTitle: Bumping CPI bosh-google-cpi to version 50.1.13
-      sha: 0b1e7ecfab9641a7524e29724314d7e9814b452c
+      commitTitle: Bumping garden-runc to version 1.107.0
+      sha: 20c5ae5a91e87f4cb459e95bf6e22ad38cd2515d
       tags:
-      - last-xenial-5964-g0b1e7ecf
+      - last-xenial-5966-g20c5ae5a
     path: .
   path: internal/manifests/bosh-deployment
 - contents:

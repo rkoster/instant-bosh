@@ -22,22 +22,22 @@
   path: /releases/name=bpm
   value:
     name: bpm
-    sha1: sha256:23eccfce87a53d09f3df4c4af58f738ad47395de314a070a5b393782f957ea1d
+    sha1: sha256:536034322e2562d772fbc65a01aca97df7847fd5f7dabdd79b8be1659f626914
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/bpm-1.4.45-ubuntu-noble-1.333-20261111-025345-004121834.tgz
-    version: 1.4.45
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/bpm-1.4.46-ubuntu-noble-1.333-20261208-220751-373415191.tgz
+    version: 1.4.46
 - type: replace
   path: /releases/name=capi
   value:
     name: capi
-    sha1: sha256:2bdd27bdc579e4bf2d7d6608d9de694c256fc8f43268e85f3839950cf8ca5111
+    sha1: sha256:8656b504cd8e8ad2320495498faab02ff4afeabe1c94f4443445ada0e4c3cf8c
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/capi-1.252.0-ubuntu-noble-1.333-20261112-100551-201169486.tgz
-    version: 1.252.0
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/capi-1.254.0-ubuntu-noble-1.333-20261204-091345-302219203.tgz
+    version: 1.254.0
 - type: replace
   path: /releases/name=cf-cli
   value:
@@ -52,82 +52,82 @@
   path: /releases/name=cf-networking
   value:
     name: cf-networking
-    sha1: sha256:652ce923b562dc9e30a62dc9b0426bf8fe6a921dfe77a3c7185911290edc116f
+    sha1: sha256:2e813453bfb3035ecd08ecfa9d99cbb3f5738e6862dd319f8c9cae40bcc29b73
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/cf-networking-3.131.0-ubuntu-noble-1.333-20261111-171736-227268098.tgz
-    version: 3.131.0
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/cf-networking-3.134.0-ubuntu-noble-1.333-20261209-171820-460143827.tgz
+    version: 3.134.0
 - type: replace
   path: /releases/name=cf-smoke-tests
   value:
     name: cf-smoke-tests
-    sha1: sha256:db02a0d4828c9cb0b4df6498d0e8f89519e8f45d292dccc7d1cfe8ba60203040
+    sha1: sha256:1ca3dc79ab6b5654584f1856216afbc69d407097c4a2ccd61568be57440911f2
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/cf-smoke-tests-42.0.287-ubuntu-noble-1.333-20261124-133844-784888783.tgz
-    version: 42.0.287
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/cf-smoke-tests-42.0.288-ubuntu-noble-1.333-20261209-022753-123791131.tgz
+    version: 42.0.288
 - type: replace
   path: /releases/name=cflinuxfs4
   value:
     name: cflinuxfs4
-    sha1: sha256:0bb995cf96487cdb3e05c41f1eee0707e8bc88b025ab4f5a4047e8da305337b0
+    sha1: sha256:4465a5331b4d80de8d582f088d50caeab32e4e7a81458c870589dbdf24466bac
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/cflinuxfs4-1.339.0-ubuntu-noble-1.333-20261127-184751-534408069.tgz
-    version: 1.339.0
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/cflinuxfs4-1.343.0-ubuntu-noble-1.333-20261208-184715-184270538.tgz
+    version: 1.343.0
 - type: replace
   path: /releases/name=credhub
   value:
     name: credhub
-    sha1: sha256:b268fe8ac21a0c0a41e63fedfde4d87d7a8389bddff0aa24d77e7c8a73efb3d4
+    sha1: sha256:837b0b46b10b219a821aef916f35ebd5fcebc92ab1defd7930a5b8129f005474
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/credhub-2.16.2-ubuntu-noble-1.333-20261118-200659-275057472.tgz
-    version: 2.16.2
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/credhub-2.17.0-ubuntu-noble-1.333-20261205-021352-199993043.tgz
+    version: 2.17.0
 - type: replace
   path: /releases/name=diego
   value:
     name: diego
-    sha1: sha256:2b4b36ba3439a41af5523daff087d8e8dddf78b1d9de05ab622be2aedc8749d5
+    sha1: sha256:a850fc2926d088f95fba3bcec3f3e6751b01494783882f79e4754e31f4d3836e
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/diego-2.154.0-ubuntu-noble-1.333-20261118-171959-749284993.tgz
-    version: 2.154.0
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/diego-2.155.0-ubuntu-noble-1.333-20261209-192348-359260538.tgz
+    version: 2.155.0
 - type: replace
   path: /releases/name=dotnet-core-buildpack
   value:
     name: dotnet-core-buildpack
-    sha1: sha256:2b01b696b635eba7bfbfc46a54503c22f12e5962874cb36a91e9239ee3ae90c7
+    sha1: sha256:dd8bf82ab5c9458c3b4ac4a20e6ea9129c4bdabebb359d5c798934883e5e8234
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/dotnet-core-buildpack-2.4.55-ubuntu-noble-1.333-20261120-122050-320886694.tgz
-    version: 2.4.55
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/dotnet-core-buildpack-2.4.56-ubuntu-noble-1.333-20261208-094220-112729221.tgz
+    version: 2.4.56
 - type: replace
   path: /releases/name=garden-runc
   value:
     name: garden-runc
-    sha1: sha256:fa1e733d4c8c89cdf6ad6b57a655c009ac0e8f6d18a195b27759251c4cc6424c
+    sha1: sha256:46c248ef4d49ef913a136e52faad0db4562dd74aa008031d3f34e0ce118ff023
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/garden-runc-1.105.0-ubuntu-noble-1.333-20261102-230003-345079256.tgz
-    version: 1.105.0
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/garden-runc-1.107.0-ubuntu-noble-1.333-20261209-230702-658391672.tgz
+    version: 1.107.0
 - type: replace
   path: /releases/name=go-buildpack
   value:
     name: go-buildpack
-    sha1: sha256:f6d3e8d90408f96837a33ff4a3ffe7dbc55ff0558119932b3deb133f9dc8ac31
+    sha1: sha256:6b95399c47f85ffa44382d987ebc4d27ed9962d5572c9e3d0f41079e8d67beb4
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/go-buildpack-1.11.2-ubuntu-noble-1.333-20261022-220204-985715081.tgz
-    version: 1.11.2
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/go-buildpack-1.11.3-ubuntu-noble-1.333-20261209-094103-938668683.tgz
+    version: 1.11.3
 - type: replace
   path: /releases/name=java-buildpack
   value:
@@ -142,62 +142,62 @@
   path: /releases/name=log-cache
   value:
     name: log-cache
-    sha1: sha256:8e8af234d6c8e04a941fe1bd8cf63b86cd74a47906ad2a258cdd639d63ba9a51
+    sha1: sha256:55015af9f8b75f0c0bae6d5d1e87273d0e19dcb21e3f1ab1715acc9b9db680c6
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/log-cache-3.2.18-ubuntu-noble-1.333-20261105-094826-445212594.tgz
-    version: 3.2.18
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/log-cache-3.2.19-ubuntu-noble-1.333-20261209-060831-181808295.tgz
+    version: 3.2.19
 - type: replace
   path: /releases/name=loggregator
   value:
     name: loggregator
-    sha1: sha256:37292a8a5f331eb87b4745f8cae9b93a18637a536b348e8ada8351be07ec38a4
+    sha1: sha256:923a3d79d7bb981cea746d9a7f8a52f864801cc43f0f0ff42771459409fe129f
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/loggregator-107.0.39-ubuntu-noble-1.333-20261106-032142-951490209.tgz
-    version: 107.0.39
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/loggregator-107.0.40-ubuntu-noble-1.333-20261209-061953-89819953.tgz
+    version: 107.0.40
 - type: replace
   path: /releases/name=loggregator-agent
   value:
     name: loggregator-agent
-    sha1: sha256:34df075891629a0051d657df029480705d0cc7bb5d28049c2d3d8aac6897a75f
+    sha1: sha256:8ad17a680539baaf17e4ae11b622d5dff12ffe60956cdda045b7851c49a5685c
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/loggregator-agent-8.3.32-ubuntu-noble-1.333-20261105-095050-006891164.tgz
-    version: 8.3.32
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/loggregator-agent-8.3.34-ubuntu-noble-1.333-20261209-225416-345308927.tgz
+    version: 8.3.34
 - type: replace
   path: /releases/name=nats
   value:
     name: nats
-    sha1: sha256:59c04afa4157729ccc6bb5c2f3c6f984ad622d32be730e1057efc9de13a233ea
+    sha1: sha256:1dfe44a00daf940fa7bd8883e1e0f104c1867e349620581a69461367daff5688
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/nats-57.28.0-ubuntu-noble-1.333-20261117-192318-914072027.tgz
-    version: 57.28.0
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/nats-57.31.0-ubuntu-noble-1.333-20261208-225152-582966217.tgz
+    version: 57.31.0
 - type: replace
   path: /releases/name=nginx-buildpack
   value:
     name: nginx-buildpack
-    sha1: sha256:4d646aa5a08a5410c2d27019c2b04b0c68692c492cb1f0a891a6f7e0d05fb47e
+    sha1: sha256:e01ea59f684d7c85a7342e9bb8154d5281281ff1ea70f076e5ae6d014ac6de4d
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/nginx-buildpack-1.2.42-ubuntu-noble-1.333-20261119-223433-949493418.tgz
-    version: 1.2.42
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/nginx-buildpack-1.2.43-ubuntu-noble-1.333-20261207-194322-076284206.tgz
+    version: 1.2.43
 - type: replace
   path: /releases/name=nodejs-buildpack
   value:
     name: nodejs-buildpack
-    sha1: sha256:3b9704d836851064768e323d8b669aff70cd9808af4035472991b3ea9041b54e
+    sha1: sha256:7416c42b76dd212581caa29b49faac37cfed6f1e8e466b4b4be0068327211d5f
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/nodejs-buildpack-1.9.8-ubuntu-noble-1.333-20261116-141906-776966979.tgz
-    version: 1.9.8
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/nodejs-buildpack-1.9.9-ubuntu-noble-1.333-20261207-200715-189425207.tgz
+    version: 1.9.9
 - type: replace
   path: /releases/name=php-buildpack
   value:
@@ -212,22 +212,22 @@
   path: /releases/name=pxc
   value:
     name: pxc
-    sha1: sha256:9e5c98648afd4c8cae10fb90d57f59974d3712cf6e6d108b26576142be2a05b9
+    sha1: sha256:0608c9bd642719450e006daa0071c896f2d100721e22c962ef48a77c26951376
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/pxc-2.0.15-ubuntu-noble-1.333-20261106-160140-789628529.tgz
-    version: 2.0.15
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/pxc-2.0.16-ubuntu-noble-1.333-20261203-000602-151336365.tgz
+    version: 2.0.16
 - type: replace
   path: /releases/name=python-buildpack
   value:
     name: python-buildpack
-    sha1: sha256:da5432a9966a36aaccbae17c833e218cbdbd01bf6bd5c60284a55da8f2de040e
+    sha1: sha256:d42605f871a48d53611a8501b08ece627348dfe5b4d9fb5ab0b0c349b8851dcb
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/python-buildpack-1.9.9-ubuntu-noble-1.333-20261027-092131-636297929.tgz
-    version: 1.9.9
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/python-buildpack-1.9.10-ubuntu-noble-1.333-20261208-093858-679014498.tgz
+    version: 1.9.10
 - type: replace
   path: /releases/name=r-buildpack
   value:
@@ -242,12 +242,12 @@
   path: /releases/name=routing
   value:
     name: routing
-    sha1: sha256:93a754bfaab75a60bddd35c4d49d54a63cda35980691c855e202483e71c95a91
+    sha1: sha256:725e4391192a40f862b71fc7052ce5957644a0083feda268acb47e6518d469c6
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/routing-0.400.0-ubuntu-noble-1.333-20261119-225110-517846246.tgz
-    version: 0.400.0
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/routing-0.403.0-ubuntu-noble-1.333-20261209-083324-744435243.tgz
+    version: 0.403.0
 - type: replace
   path: /releases/name=ruby-buildpack
   value:
@@ -262,12 +262,12 @@
   path: /releases/name=silk
   value:
     name: silk
-    sha1: sha256:d1d887655c0f330f5f789b4d9985427167c701a3d09fb43ab637ad9cb73480f9
+    sha1: sha256:2c7221ab42ff11a2be6bc034dfbbc52481af4be5e9cbfde860d2ccfb053e767c
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/silk-3.131.0-ubuntu-noble-1.333-20261111-171951-495950068.tgz
-    version: 3.131.0
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/silk-3.134.0-ubuntu-noble-1.333-20261209-182947-64327648.tgz
+    version: 3.134.0
 - type: replace
   path: /releases/name=staticfile-buildpack
   value:
@@ -282,22 +282,22 @@
   path: /releases/name=statsd-injector
   value:
     name: statsd-injector
-    sha1: sha256:27b2962ec9bcc0089851d9ed7ded085d4d75e982a3c02cbc288e63ed7c7a68fa
+    sha1: sha256:5873b016ac25188cfa13423ebf6cd5120196ef9f3209a2bcc544d0693dd288aa
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/statsd-injector-1.11.64-ubuntu-noble-1.333-20261106-032140-8423934.tgz
-    version: 1.11.64
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/statsd-injector-1.11.65-ubuntu-noble-1.333-20261208-215836-97762873.tgz
+    version: 1.11.65
 - type: replace
   path: /releases/name=uaa
   value:
     name: uaa
-    sha1: sha256:7f5ba69008e8e77f5e49b1ebc689a5aa3d056a7c422c0296102810b988170d5f
+    sha1: sha256:ef54f6199fed67dddc852cb3fdf297acc5939bcd07b2d53c44a551d153ece660
     stemcell:
       os: ubuntu-noble
       version: "1.333"
-    url: https://storage.googleapis.com/cf-deployment-compiled-releases/uaa-79.12.0-ubuntu-noble-1.333-20261118-211242-017461141.tgz
-    version: 79.12.0
+    url: https://storage.googleapis.com/cf-deployment-compiled-releases/uaa-79.13.0-ubuntu-noble-1.333-20261205-013328-843614631.tgz
+    version: 79.13.0
 - type: replace
   path: /releases/name=cflinuxfs5
   value:

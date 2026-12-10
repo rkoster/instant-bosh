@@ -1,6 +1,6 @@
 ---
 name: cf
-manifest_version: v62.5.0
+manifest_version: v63.0.0
 update:
   canaries: 1
   canary_watch_time: 30000-1200000
@@ -13,6 +13,7 @@ addons:
     stemcell:
     - os: ubuntu-jammy
     - os: ubuntu-noble
+    - os: ubuntu-resolute
   exclude:
     jobs:
     - name: smoke_tests
@@ -40,6 +41,7 @@ addons:
     stemcell:
     - os: ubuntu-jammy
     - os: ubuntu-noble
+    - os: ubuntu-resolute
   jobs:
   - name: loggr-forwarder-agent
     release: loggregator-agent
@@ -59,6 +61,7 @@ addons:
     stemcell:
     - os: ubuntu-jammy
     - os: ubuntu-noble
+    - os: ubuntu-resolute
   exclude:
     jobs:
     - name: smoke_tests
@@ -89,6 +92,7 @@ addons:
     stemcell:
       - os: ubuntu-jammy
       - os: ubuntu-noble
+      - os: ubuntu-resolute
   exclude:
     jobs:
     - name: smoke_tests
@@ -836,8 +840,8 @@ instance_groups:
       cloud_controller: {as: cloud_controller, shared: true}
     properties:
       name: cf-deployment
-      build: v62.5.0 # AUTO-POPULATED; DO NOT EDIT
-      version: 62 # AUTO-POPULATED; DO NOT EDIT
+      build: v63.0.0 # AUTO-POPULATED; DO NOT EDIT
+      version: 63 # AUTO-POPULATED; DO NOT EDIT
       router:
         route_services_secret: "((router_route_services_secret))"
       system_domain: "((system_domain))"
@@ -2892,117 +2896,117 @@ releases:
   version: 2.0.1
   sha1: sha256:3bcfb24883e10d5e0f1e5c22bb5da412a50495a78621dfbc601137450a2553ee
 - name: bpm
-  url: https://bosh.io/d/github.com/cloudfoundry/bpm-release?v=1.4.45
-  version: 1.4.45
-  sha1: sha256:ff12a6edd6277a571827a26199377adad0d0febb5ab81dc14fbdcfdbd5bc01fb
+  url: https://bosh.io/d/github.com/cloudfoundry/bpm-release?v=1.4.46
+  version: 1.4.46
+  sha1: sha256:117c992096bc75f031285f3c923452f9f06da77a691fdb3175fed7a16172e1d8
 - name: capi
-  url: https://bosh.io/d/github.com/cloudfoundry/capi-release?v=1.252.0
-  version: 1.252.0
-  sha1: sha256:75bd2c99eabb69afb2d896e85dee0045d439dfbedcb3f8b9c5fb031775c3b650
+  url: https://bosh.io/d/github.com/cloudfoundry/capi-release?v=1.254.0
+  version: 1.254.0
+  sha1: sha256:594d8206f5b2c449bb6e82c16fed99d684f07f5d8c5cb6f83df47a876b6e9214
 - name: cf-networking
-  url: https://bosh.io/d/github.com/cloudfoundry/cf-networking-release?v=3.131.0
-  version: 3.131.0
-  sha1: sha256:28bedae098c80e51664808cead3c848ea4d2b6fe7819f6fea4ff8483e8b44a5c
+  url: https://bosh.io/d/github.com/cloudfoundry/cf-networking-release?v=3.134.0
+  version: 3.134.0
+  sha1: sha256:b3b0ece793dafa3601887ac65328586f52729323ff6122fcd8a2f19703b30db2
 - name: cf-smoke-tests
-  url: https://bosh.io/d/github.com/cloudfoundry/cf-smoke-tests-release?v=42.0.287
-  version: 42.0.287
-  sha1: sha256:ed23f7113ae2e911c9b9af49b862280632a4ac588f5fe54106737531ae9f0093
+  url: https://bosh.io/d/github.com/cloudfoundry/cf-smoke-tests-release?v=42.0.288
+  version: 42.0.288
+  sha1: sha256:78077c77db915483639aa9b5c6e88838fb0b581fcfb7a19b85f8a18b2b58c5cd
 - name: cflinuxfs4
-  url: https://bosh.io/d/github.com/cloudfoundry/cflinuxfs4-release?v=1.339.0
-  version: 1.339.0
-  sha1: sha256:91de6bb3a762c3ac3a19675ef82720b4171d40bbf4df99d25de2e5a69068e36f
+  url: https://bosh.io/d/github.com/cloudfoundry/cflinuxfs4-release?v=1.343.0
+  version: 1.343.0
+  sha1: sha256:14caab6ac0870cc39cfab8515382106c8766e91887cfc8cd0dcea2bd7da88294
 - name: cflinuxfs5
   url: https://bosh.io/d/github.com/cloudfoundry/cflinuxfs5-release?v=0.74.0
   version: 0.74.0
   sha1: sha256:01ccba437fdc94d853db4b44aeb5b462e435554062ad12159297ff270d3fb9d4
 - name: credhub
-  url: https://bosh.io/d/github.com/pivotal-cf/credhub-release?v=2.16.2
-  version: 2.16.2
-  sha1: sha256:67b56e109f3bd18f91f8115f64580ad58997ff1f0e624a7f1c89ebc244f0b233
+  url: https://bosh.io/d/github.com/pivotal-cf/credhub-release?v=2.17.0
+  version: 2.17.0
+  sha1: sha256:58a1c38fa15b9cabaeb380f025776f9d3f6fa4e816cf5655aaf4a5ae1e83e94d
 - name: diego
-  url: https://bosh.io/d/github.com/cloudfoundry/diego-release?v=2.154.0
-  version: 2.154.0
-  sha1: sha256:e1c41b62c7b86b74ab87eaf128dee5f6925aae19dcf81df6430dd87be958356e
+  url: https://bosh.io/d/github.com/cloudfoundry/diego-release?v=2.155.0
+  version: 2.155.0
+  sha1: sha256:e7f7d649d0aba88805d4195f6edb16fb1dab267062ba935fb7ced9ffcb5e21ca
 - name: dotnet-core-buildpack
-  url: https://bosh.io/d/github.com/cloudfoundry/dotnet-core-buildpack-release?v=2.4.55
-  version: 2.4.55
-  sha1: sha256:d05df5f7caeb7985f6cad64536036bba1b81fd7483fe06b1398b46e287322d43
+  url: https://bosh.io/d/github.com/cloudfoundry/dotnet-core-buildpack-release?v=2.4.56
+  version: 2.4.56
+  sha1: sha256:9593d80de0519128c5791ad5c000995a70a5c53bc7dbfbc57d16673e5e2feecf
 - name: garden-runc
-  url: https://bosh.io/d/github.com/cloudfoundry/garden-runc-release?v=1.105.0
-  version: 1.105.0
-  sha1: sha256:ce3ac0795db0adc6feac450294263f984f75a09c49ccde3a3855e7d8950f0289
+  url: https://bosh.io/d/github.com/cloudfoundry/garden-runc-release?v=1.107.0
+  version: 1.107.0
+  sha1: sha256:b02cf0f0df6c22a7af3163efad15448cfed141e9a7e5d233ae22854d1190a8b7
 - name: go-buildpack
-  url: https://bosh.io/d/github.com/cloudfoundry/go-buildpack-release?v=1.11.2
-  version: 1.11.2
-  sha1: sha256:c80fccf1cc727d3dbd05610fa943953adede6b8c138d0c05d2f30ef33d7c35ef
+  url: https://bosh.io/d/github.com/cloudfoundry/go-buildpack-release?v=1.11.3
+  version: 1.11.3
+  sha1: sha256:0856004e20e0b00e8a9552e184a13611b6d4cb9dad6d522f9aadf936c55389f3
 - name: java-buildpack
   url: https://bosh.io/d/github.com/cloudfoundry/java-buildpack-release?v=5.1.4
   version: 5.1.4
   sha1: sha256:db836fd1864a92bc9a7c70bf61b967562438c0e8ed50d875612fba9ef6530165
 - name: loggregator
-  url: https://bosh.io/d/github.com/cloudfoundry/loggregator-release?v=107.0.39
-  version: 107.0.39
-  sha1: sha256:c9e129a49d6bac9f5ffbb010ab391d9baf875f94b80cbebb5a82b11ea6393e94
+  url: https://bosh.io/d/github.com/cloudfoundry/loggregator-release?v=107.0.40
+  version: 107.0.40
+  sha1: sha256:b0c82a19c263945249ce1f01e2392d6e37a18f29277bf8cea3edc5d352d403ee
 - name: nats
-  url: https://bosh.io/d/github.com/cloudfoundry/nats-release?v=57.28.0
-  version: 57.28.0
-  sha1: sha256:d3e2df9d941ee80e95fc39cd6af9a2a7aab5f3c87da96531f25121591b4c40b6
+  url: https://bosh.io/d/github.com/cloudfoundry/nats-release?v=57.31.0
+  version: 57.31.0
+  sha1: sha256:835c2462585cc493859875fe041847528740db8c05d441c3f3c4ee69b50d5dd6
 - name: nginx-buildpack
-  url: https://bosh.io/d/github.com/cloudfoundry/nginx-buildpack-release?v=1.2.42
-  version: 1.2.42
-  sha1: sha256:8d3d8d4840e711e049a937bfcc3c62187a933a00bcae52d75a77662b5a365c5a
+  url: https://bosh.io/d/github.com/cloudfoundry/nginx-buildpack-release?v=1.2.43
+  version: 1.2.43
+  sha1: sha256:a3e93e70b4b4ea54f0d828b0a7a3203b95fbaf1d59143f072cc3fd8873265b98
 - name: r-buildpack
   url: https://bosh.io/d/github.com/cloudfoundry/r-buildpack-release?v=1.2.29
   version: 1.2.29
   sha1: sha256:8b48bb297574bf3a76d8d81aaa165f0c12b61cf2ac2689ec3cec04743bdf18e7
 - name: nodejs-buildpack
-  url: https://bosh.io/d/github.com/cloudfoundry/nodejs-buildpack-release?v=1.9.8
-  version: 1.9.8
-  sha1: sha256:1c299ab058e2050d2311b0920cbdf2749d109a78e66378db5e58af6519d15018
+  url: https://bosh.io/d/github.com/cloudfoundry/nodejs-buildpack-release?v=1.9.9
+  version: 1.9.9
+  sha1: sha256:d3448920ca12de829c6a9bdc1b1d8d904b8e6c06a511708f64932d2796c9d472
 - name: php-buildpack
   url: https://bosh.io/d/github.com/cloudfoundry/php-buildpack-release?v=5.1.6
   version: 5.1.6
   sha1: sha256:9722f251cb10413d2c0eb75010c97c9e90f62f22fd3003c3e43a20c774ca7ba2
 - name: pxc
-  url: https://bosh.io/d/github.com/cloudfoundry/pxc-release?v=2.0.15
-  version: 2.0.15
-  sha1: sha256:6fe7077f414e6e6ff55aa5e2f3d2aff289bc108db3004108b428ec9368598bcb
+  url: https://bosh.io/d/github.com/cloudfoundry/pxc-release?v=2.0.16
+  version: 2.0.16
+  sha1: sha256:b050925484c933b58d79fea723352015090e881ef84deba68e74999dcf0cd243
 - name: python-buildpack
-  url: https://bosh.io/d/github.com/cloudfoundry/python-buildpack-release?v=1.9.9
-  version: 1.9.9
-  sha1: sha256:a6ab911a5f1a61239bf6e03ba0dcfae51d024ee65619853b888d8cf60954808b
+  url: https://bosh.io/d/github.com/cloudfoundry/python-buildpack-release?v=1.9.10
+  version: 1.9.10
+  sha1: sha256:d942bc087a600341aec35009b947a4d45e286aa61414ae02a6acd62548f62ac3
 - name: routing
-  url: https://bosh.io/d/github.com/cloudfoundry/routing-release?v=0.400.0
-  version: 0.400.0
-  sha1: sha256:6a353b3ce5da6763614ca9d596ba289765e71f67efa387fd00fb89c077862377
+  url: https://bosh.io/d/github.com/cloudfoundry/routing-release?v=0.403.0
+  version: 0.403.0
+  sha1: sha256:d5a8eff442dc25c104dc852aa2db8c1617d83bdd69c2f67ab9187cb0e49dfda2
 - name: ruby-buildpack
   url: https://bosh.io/d/github.com/cloudfoundry/ruby-buildpack-release?v=1.11.5
   version: 1.11.5
   sha1: sha256:20811ff1409e06a1907b29dd0634f14a78a7f9ebf8d116a93f76985b491ae34d
 - name: silk
-  url: https://bosh.io/d/github.com/cloudfoundry/silk-release?v=3.131.0
-  version: 3.131.0
-  sha1: sha256:3d8cf656457534964e3a7d46f77b59de32a15ae609302a63923a12c9511ce11f
+  url: https://bosh.io/d/github.com/cloudfoundry/silk-release?v=3.134.0
+  version: 3.134.0
+  sha1: sha256:39bc1afbdfdfe355c675e3bdfd0b65020923290f732ac9045e80bb768e6ca807
 - name: staticfile-buildpack
   url: https://bosh.io/d/github.com/cloudfoundry/staticfile-buildpack-release?v=1.6.42
   version: 1.6.42
   sha1: sha256:bab9043d60a95c64acdd6d3b11d14eb1ee8f9364631ca9b66ec9a04d25c019cb
 - name: statsd-injector
-  url: https://bosh.io/d/github.com/cloudfoundry/statsd-injector-release?v=1.11.64
-  version: 1.11.64
-  sha1: sha256:6de1d00ee83dcc16ee710ab918c94bc86ab56ef8729fdc950a8abe63b30882f6
+  url: https://bosh.io/d/github.com/cloudfoundry/statsd-injector-release?v=1.11.65
+  version: 1.11.65
+  sha1: sha256:4657397b2801341d03a61b676ef92c46f9a850afbf0361df444685063ab02775
 - name: uaa
-  url: https://bosh.io/d/github.com/cloudfoundry/uaa-release?v=79.12.0
-  version: 79.12.0
-  sha1: sha256:98573b6dd8856131d36d16bdbdca938eb36f1304e6499e2481726acbc1a3bc45
+  url: https://bosh.io/d/github.com/cloudfoundry/uaa-release?v=79.13.0
+  version: 79.13.0
+  sha1: sha256:3419a1699093d6b2f254c8325ab606fe34002cd567e3a6b952c04b70a4c6e0c9
 - name: loggregator-agent
-  url: https://bosh.io/d/github.com/cloudfoundry/loggregator-agent-release?v=8.3.32
-  version: 8.3.32
-  sha1: sha256:dcafab79087558b0aed137f5b32e8636f3788296bbce1027d91ed341703fb743
+  url: https://bosh.io/d/github.com/cloudfoundry/loggregator-agent-release?v=8.3.34
+  version: 8.3.34
+  sha1: sha256:cbde69e891e0d1d3bf101653795203166956b7265a34d1d7278dbdff911172b7
 - name: log-cache
-  url: https://bosh.io/d/github.com/cloudfoundry/log-cache-release?v=3.2.18
-  version: 3.2.18
-  sha1: sha256:2157c797af07542c2eba640790b0389adb58806864c9f27793d1a18cf3a2db54
+  url: https://bosh.io/d/github.com/cloudfoundry/log-cache-release?v=3.2.19
+  version: 3.2.19
+  sha1: sha256:8e6264e48b17f3ef2d424e73ca6bcdc027bd69380f866dcfc97f609139099014
 - name: bosh-dns-aliases
   url: https://bosh.io/d/github.com/cloudfoundry/bosh-dns-aliases-release?v=0.0.5
   version: 0.0.5
