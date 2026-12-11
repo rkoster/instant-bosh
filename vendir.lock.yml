@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bumping garden-runc to version 1.107.0
-      sha: 20c5ae5a91e87f4cb459e95bf6e22ad38cd2515d
+      commitTitle: Bumping bosh to version 284.0.1
+      sha: 2b4c9f8bea788baf64a080dfe75e57e7e8713f78
       tags:
-      - last-xenial-5966-g20c5ae5a
+      - last-xenial-5969-g2b4c9f8b
     path: bosh-deployment
   - git:
       commitTitle: Use final release v1 from bosh.io
@@ -22,10 +22,10 @@ directories:
   path: internal/manifests/cf-deployment
 - contents:
   - git:
-      commitTitle: Bumping garden-runc to version 1.107.0
-      sha: 20c5ae5a91e87f4cb459e95bf6e22ad38cd2515d
+      commitTitle: Bumping bosh to version 284.0.1
+      sha: 2b4c9f8bea788baf64a080dfe75e57e7e8713f78
       tags:
-      - last-xenial-5966-g20c5ae5a
+      - last-xenial-5969-g2b4c9f8b
     path: .
   path: internal/manifests/bosh-deployment
 - contents:
