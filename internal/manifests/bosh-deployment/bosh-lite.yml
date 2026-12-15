@@ -3,16 +3,16 @@
   type: replace
   value:
     name: garden-runc
-    sha1: 032e368c1c197f555ffbe837a24b52ca99e73045
-    url: https://bosh-compiled-release-tarballs.s3.amazonaws.com/garden-runc-1.107.0-ubuntu-noble-1.715.tgz
+    sha1: 225d8d3fc9666a0343d2edf9f27da80076e7fd1d
+    url: https://bosh-compiled-release-tarballs.s3.amazonaws.com/garden-runc-1.107.0-ubuntu-noble-1.743.tgz
     version: 1.107.0
 - path: /releases/-
   release: bosh-warden-cpi
   type: replace
   value:
     name: bosh-warden-cpi
-    sha1: 3fec86297976946c1e571b636884cb2636913fda
-    url: https://bosh-compiled-release-tarballs.s3.amazonaws.com/bosh-warden-cpi-45.2.13-ubuntu-noble-1.715.tgz
+    sha1: fbc0a2de988b2dff07aa467eee9c5e80159bc749
+    url: https://bosh-compiled-release-tarballs.s3.amazonaws.com/bosh-warden-cpi-45.2.13-ubuntu-noble-1.743.tgz
     version: 45.2.13
 - path: /instance_groups/name=bosh/jobs/-
   type: replace

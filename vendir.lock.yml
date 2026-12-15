@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bumping bosh to version 284.0.2
-      sha: 5670eb3dba95524bd6a1ff8a238601ebcd0512db
+      commitTitle: Bumping Stemcell gcp-ubuntu-jammy-stemcell to version 1.1573
+      sha: aad8f2db874f32fc2a5998d5d71bba57917d4057
       tags:
-      - last-xenial-5972-g5670eb3d
+      - last-xenial-6002-gaad8f2db
     path: bosh-deployment
   - git:
       commitTitle: Use final release v1 from bosh.io
@@ -14,18 +14,18 @@ directories:
   path: manifests
 - contents:
   - git:
-      commitTitle: Update cf-deployment manifest version to v63.0.0
-      sha: 0351bb64086d681f2dbf5e8642d6576916b36883
+      commitTitle: Update cf-deployment manifest version to v63.1.0
+      sha: 0693f2de4bd71e83399e39d2555b548985fe512a
       tags:
-      - v63.0.0
+      - v63.1.0
     path: .
   path: internal/manifests/cf-deployment
 - contents:
   - git:
-      commitTitle: Bumping bosh to version 284.0.2
-      sha: 5670eb3dba95524bd6a1ff8a238601ebcd0512db
+      commitTitle: Bumping Stemcell gcp-ubuntu-jammy-stemcell to version 1.1573
+      sha: aad8f2db874f32fc2a5998d5d71bba57917d4057
       tags:
-      - last-xenial-5972-g5670eb3d
+      - last-xenial-6002-gaad8f2db
     path: .
   path: internal/manifests/bosh-deployment
 - contents:
