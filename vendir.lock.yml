@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bumping Stemcell gcp-ubuntu-jammy-stemcell to version 1.1573
-      sha: aad8f2db874f32fc2a5998d5d71bba57917d4057
+      commitTitle: Bumping credhub to version 2.18.0
+      sha: d831f136f041ef8a380675e3f604f704b43c6f2c
       tags:
-      - last-xenial-6002-gaad8f2db
+      - last-xenial-6005-gd831f136
     path: bosh-deployment
   - git:
       commitTitle: Use final release v1 from bosh.io
@@ -22,10 +22,10 @@ directories:
   path: internal/manifests/cf-deployment
 - contents:
   - git:
-      commitTitle: Bumping Stemcell gcp-ubuntu-jammy-stemcell to version 1.1573
-      sha: aad8f2db874f32fc2a5998d5d71bba57917d4057
+      commitTitle: Bumping credhub to version 2.18.0
+      sha: d831f136f041ef8a380675e3f604f704b43c6f2c
       tags:
-      - last-xenial-6002-gaad8f2db
+      - last-xenial-6005-gd831f136
     path: .
   path: internal/manifests/bosh-deployment
 - contents:
