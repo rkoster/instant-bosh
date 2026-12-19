@@ -14,10 +14,10 @@ directories:
   path: manifests
 - contents:
   - git:
-      commitTitle: Update cf-deployment manifest version to v63.1.0
-      sha: 0693f2de4bd71e83399e39d2555b548985fe512a
+      commitTitle: Update cf-deployment manifest version to v64.0.0
+      sha: 0cbd913dad239d67b567c31ec1ae400dec1eb488
       tags:
-      - v63.1.0
+      - v64.0.0
     path: .
   path: internal/manifests/cf-deployment
 - contents:
