@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bumping credhub to version 2.18.0
-      sha: d831f136f041ef8a380675e3f604f704b43c6f2c
+      commitTitle: Bumping CPI bosh-google-cpi to version 50.1.14
+      sha: dc8a303bddd9f4df571ead68ff34922108cb7d4d
       tags:
-      - last-xenial-6005-gd831f136
+      - last-xenial-6017-gdc8a303b
     path: bosh-deployment
   - git:
       commitTitle: Use final release v1 from bosh.io
@@ -22,10 +22,10 @@ directories:
   path: internal/manifests/cf-deployment
 - contents:
   - git:
-      commitTitle: Bumping credhub to version 2.18.0
-      sha: d831f136f041ef8a380675e3f604f704b43c6f2c
+      commitTitle: Bumping CPI bosh-google-cpi to version 50.1.14
+      sha: dc8a303bddd9f4df571ead68ff34922108cb7d4d
       tags:
-      - last-xenial-6005-gd831f136
+      - last-xenial-6017-gdc8a303b
     path: .
   path: internal/manifests/bosh-deployment
 - contents:
