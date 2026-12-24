@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bumping bosh to version 284.0.3
-      sha: 10446d57338f5993d7c07c4b0f9803775ad838b2
+      commitTitle: Bumping bpm to version 1.4.47
+      sha: 9a4b232671e5f676c41b64979619faf145f0e362
       tags:
-      - last-xenial-6022-g10446d57
+      - last-xenial-6029-g9a4b2326
     path: bosh-deployment
   - git:
       commitTitle: Use final release v1 from bosh.io
@@ -22,10 +22,10 @@ directories:
   path: internal/manifests/cf-deployment
 - contents:
   - git:
-      commitTitle: Bumping bosh to version 284.0.3
-      sha: 10446d57338f5993d7c07c4b0f9803775ad838b2
+      commitTitle: Bumping bpm to version 1.4.47
+      sha: 9a4b232671e5f676c41b64979619faf145f0e362
       tags:
-      - last-xenial-6022-g10446d57
+      - last-xenial-6029-g9a4b2326
     path: .
   path: internal/manifests/bosh-deployment
 - contents:
