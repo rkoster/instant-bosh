@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bumping credhub to version 2.18.1
-      sha: 5efa30fc484ac0263f471651e7bcb74dbab82fbd
+      commitTitle: Bumping backup-and-restore-sdk to version 1.20.12
+      sha: fc3397d4f21c515b1f2e841ff2bdca8069cefe2c
       tags:
-      - last-xenial-6032-g5efa30fc
+      - last-xenial-6079-gfc3397d4
     path: bosh-deployment
   - git:
       commitTitle: Use final release v1 from bosh.io
@@ -22,10 +22,10 @@ directories:
   path: internal/manifests/cf-deployment
 - contents:
   - git:
-      commitTitle: Bumping credhub to version 2.18.1
-      sha: 5efa30fc484ac0263f471651e7bcb74dbab82fbd
+      commitTitle: Bumping backup-and-restore-sdk to version 1.20.12
+      sha: fc3397d4f21c515b1f2e841ff2bdca8069cefe2c
       tags:
-      - last-xenial-6032-g5efa30fc
+      - last-xenial-6079-gfc3397d4
     path: .
   path: internal/manifests/bosh-deployment
 - contents:
