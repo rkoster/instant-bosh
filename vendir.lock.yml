@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Bumping backup-and-restore-sdk to version 1.20.12
-      sha: fc3397d4f21c515b1f2e841ff2bdca8069cefe2c
+      commitTitle: Bumping garden-runc to version 1.108.0
+      sha: 9572102a150d8cde9e856a1181e7a032d51318dd
       tags:
-      - last-xenial-6079-gfc3397d4
+      - last-xenial-6081-g9572102a
     path: bosh-deployment
   - git:
       commitTitle: Use final release v1 from bosh.io
@@ -22,10 +22,10 @@ directories:
   path: internal/manifests/cf-deployment
 - contents:
   - git:
-      commitTitle: Bumping backup-and-restore-sdk to version 1.20.12
-      sha: fc3397d4f21c515b1f2e841ff2bdca8069cefe2c
+      commitTitle: Bumping garden-runc to version 1.108.0
+      sha: 9572102a150d8cde9e856a1181e7a032d51318dd
       tags:
-      - last-xenial-6079-gfc3397d4
+      - last-xenial-6081-g9572102a
     path: .
   path: internal/manifests/bosh-deployment
 - contents:
